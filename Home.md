@@ -1,0 +1,3 @@
+Welcome to the galaxy wiki!
+This Effects are very simple for new user and also expert.
+Thank you.....
